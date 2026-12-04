@@ -1,7 +1,6 @@
 ---
 import Seo from "@/components/site/seo.astro";
-import ThemeToggle from "@/components/site/theme.astro";
-import { SITE, THEME } from "@/config";
+import { SITE } from "@/config";
 import "@/styles/global.css";
 
 interface Props {
@@ -30,8 +29,8 @@ const {
       canonical={canonical}
       noindex={noindex}
     />
-    <meta name="theme-color" content={THEME.colors.light} />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content={SITE.themeColor} />
+    <meta name="color-scheme" content="dark" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link
       rel="apple-touch-icon"
@@ -52,16 +51,13 @@ const {
     />
   </head>
   <body>
-    <ThemeToggle />
     <slot />
     <script>
       import { initEmail } from "@/scripts/fun";
       import { initCat } from "@/scripts/cat";
       import { initI18n } from "@/i18n";
-      import { initTheme } from "@/scripts/theme";
 
       initI18n();
-      initTheme();
       initCat();
       initEmail();
     </script>

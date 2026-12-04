@@ -9,19 +9,12 @@ export const SITE = {
   lang: "pt-BR",
   locale: "pt_BR",
   languages: ["pt-BR", "en"],
+  themeColor: "#120b18",
   image: "/og.png",
   imageAlt: "cantinho do thom na internet (≧◡≦)",
   twitter: {
     site: "@thukitrash",
     creator: "@thukitrash",
-  },
-} as const;
-
-export const THEME = {
-  key: "theme",
-  colors: {
-    light: "#fafafa",
-    dark: "#0e0e0d",
   },
 } as const;
 

@@ -24,7 +24,7 @@ site feito com:
 
 ### ✨ recursos
 
-- 🌗 toggle de tema claro e escuro (ele tmb vê pelo dispositivo)
+- 🖤 tema escuro fixo
 - 🌐 site em português e inglês (detecta o idioma do navegador, com toggle no rodapé)
 - 🎵 player de música com créditos
 - 🃏 cards de perfil
@@ -91,7 +91,7 @@ src/
 ├── i18n/        # traduções e troca de idioma (pt/en)
 ├── layouts/     # base das páginas
 ├── pages/       # rotas (home, 404)
-├── scripts/     # lógica client-side (tema, player, peixe)
+├── scripts/     # lógica client-side (player, peixe)
 └── styles/      # estilos globais e tokens do Tailwind
 ```
 

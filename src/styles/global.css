@@ -3,14 +3,15 @@
 
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
-
 @theme {
-  --color-paper: #fafafa;
-  --color-ink: #111111;
-  --color-muted: #777777;
-  --color-soft: #eeeeec;
-  --color-line: #191919;
+  --color-paper: #120b18;
+  --color-ink: #f3e9fa;
+  --color-muted: #b49ac6;
+  --color-soft: #1e1229;
+  --color-line: #3a2450;
+  --color-accent: #c084fc;
+  --color-accent-strong: #d8b4fe;
+  --color-pink: #f472b6;
   --font-sans: "Comic Sans MS", "Comic Relief", Arial, sans-serif;
   --font-display: "Sniglet", Arial, sans-serif;
   --breakpoint-desktop: 780px;
@@ -18,30 +19,10 @@
   --animate-cat-spin: cat-spin 0.5s ease;
 }
 
-html.dark {
-  --color-paper: #0e0e0d;
-  --color-ink: #f3f3f1;
-  --color-muted: #989896;
-  --color-soft: #1b1b19;
-  --color-line: #2a2a27;
-  color-scheme: dark;
-}
-
-@media (prefers-color-scheme: dark) {
-  html:not(.light) {
-    --color-paper: #0e0e0d;
-    --color-ink: #f3f3f1;
-    --color-muted: #989896;
-    --color-soft: #1b1b19;
-    --color-line: #2a2a27;
-    color-scheme: dark;
-  }
-}
-
 @layer base {
   html {
     background: var(--color-paper);
-    color-scheme: light;
+    color-scheme: dark;
   }
 
   body {
@@ -54,9 +35,11 @@ html.dark {
     font-size: 1rem;
     line-height: 1.45;
     text-align: center;
-    transition:
-      background-color 0.25s ease,
-      color 0.25s ease;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-pink) 35%, transparent);
+    color: var(--color-ink);
   }
 
   @media (min-width: 780px) {
@@ -108,8 +91,8 @@ html.dark {
     border-radius: 999px;
     background: linear-gradient(
       to right,
-      var(--color-ink) 0 var(--player-progress),
-      color-mix(in srgb, var(--color-ink) 14%, transparent)
+      var(--color-accent) 0 var(--player-progress),
+      color-mix(in srgb, var(--color-accent) 18%, transparent)
         var(--player-progress) 100%
     );
   }
@@ -117,13 +100,13 @@ html.dark {
   &::-moz-range-track {
     height: 4px;
     border-radius: 999px;
-    background: color-mix(in srgb, var(--color-ink) 14%, transparent);
+    background: color-mix(in srgb, var(--color-accent) 18%, transparent);
   }
 
   &::-moz-range-progress {
     height: 4px;
     border-radius: 999px;
-    background: var(--color-ink);
+    background: var(--color-accent);
   }
 
   &::-webkit-slider-thumb {
@@ -131,7 +114,7 @@ html.dark {
     width: 12px;
     height: 12px;
     margin-top: -4px;
-    border: 1.5px solid var(--color-ink);
+    border: 1.5px solid var(--color-accent);
     border-radius: 50%;
     background: var(--color-paper);
     box-shadow: 0 0 0 2px var(--color-soft);
@@ -141,7 +124,7 @@ html.dark {
   &::-moz-range-thumb {
     width: 12px;
     height: 12px;
-    border: 1.5px solid var(--color-ink);
+    border: 1.5px solid var(--color-accent);
     border-radius: 50%;
     background: var(--color-paper);
   }
@@ -157,7 +140,7 @@ html.dark {
   }
 
   &:focus-visible {
-    outline: 2px solid var(--color-ink);
+    outline: 2px solid var(--color-accent);
     outline-offset: 2px;
   }
 

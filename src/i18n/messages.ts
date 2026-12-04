@@ -13,10 +13,6 @@ export const pt = {
   "profile.label": "perfil do thom",
   "profile.avatarAlt": "avatar do thom",
 
-  "theme.toggle": "Alternar tema",
-  "theme.dark": "Ativar tema escuro",
-  "theme.light": "Ativar tema claro",
-
   "lang.group": "Mudar idioma",
   "lang.pt": "português",
   "lang.en": "inglês",
@@ -66,7 +62,6 @@ export const pt = {
 
   "cat.label": "girar o gato",
 
-
   "player.empty": "sem música por enquanto",
   "player.playing": "tocando agora...",
   "player.paused": "em pausa",
@@ -98,10 +93,6 @@ export type MessageKey = keyof typeof pt;
 export const en: Record<MessageKey, string> = {
   "profile.label": "thom's profile",
   "profile.avatarAlt": "thom's avatar",
-
-  "theme.toggle": "Toggle theme",
-  "theme.dark": "Enable dark theme",
-  "theme.light": "Enable light theme",
 
   "lang.group": "Change language",
   "lang.pt": "Portuguese",
@@ -151,7 +142,6 @@ export const en: Record<MessageKey, string> = {
     "crying, rain, dry people, being alone, too much noise, math, being bored, prejudice",
 
   "cat.label": "spin the cat",
-
 
   "player.empty": "no music for now",
   "player.playing": "now playing...",
